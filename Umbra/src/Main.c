@@ -54,7 +54,7 @@ void render(void)
 {
 	clear_color_buffer(0xFF000000, window_width, window_height);
 	draw_grid(color_buffer, window_width, window_height, 15, 0x40404040);
-	draw_point_cube(&point_cube, &color_buffer, window_width, window_height);
+	draw_point_cube(&point_cube, color_buffer, window_width, window_height);
 	render_color_buffer(window_width);
 	SDL_RenderPresent(renderer);
 }
