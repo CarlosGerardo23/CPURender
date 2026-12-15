@@ -22,6 +22,15 @@
     <ClCompile Include="src\window.c">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="src\camera.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\point_cube.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\vector.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="include\raw_sprite.h">
@@ -31,6 +40,15 @@
       <Filter>include</Filter>
     </ClInclude>
     <ClInclude Include="include\window.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\camera.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\point_cube.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\vector.h">
       <Filter>include</Filter>
     </ClInclude>
   </ItemGroup>
